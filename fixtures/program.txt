@@ -1,0 +1,5 @@
+site east sequence e1 -> e2
+site west sequence w1 -> w2
+pair card4: e1 before w2
+break found after east.e2 before west.w2 on possible
+break paired from east.e1 to west.w2 on guaranteed

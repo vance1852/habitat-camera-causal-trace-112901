@@ -1,0 +1,92 @@
+{
+  "events": [
+    {
+      "id": "e1",
+      "site": "east",
+      "range": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "e2",
+      "site": "east",
+      "range": [
+        5,
+        9
+      ]
+    },
+    {
+      "id": "w1",
+      "site": "west",
+      "range": [
+        2,
+        7
+      ]
+    },
+    {
+      "id": "w2",
+      "site": "west",
+      "range": [
+        7,
+        12
+      ]
+    },
+    {
+      "id": "s1",
+      "site": "south",
+      "range": [
+        15,
+        19
+      ]
+    }
+  ],
+  "prior": [
+    {
+      "id": "talk7",
+      "edition": 1,
+      "order": [
+        "e1",
+        "w1",
+        "e2",
+        "w2"
+      ],
+      "rule": "found"
+    }
+  ],
+  "changes": [
+    {
+      "edition": 2,
+      "card": "card7",
+      "before": "w2",
+      "after": "e2"
+    },
+    {
+      "edition": 3,
+      "event": "w2",
+      "range": [
+        12,
+        15
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "site": "south",
+      "event": "s1"
+    }
+  ],
+  "asOf": [
+    1,
+    2,
+    3
+  ],
+  "changedCoverage": [
+    {
+      "edition": 3,
+      "site": "west",
+      "event": "w2",
+      "type": "clock-calibration"
+    }
+  ]
+}
